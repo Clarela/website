@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- shared:head -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Clarela" />
+    <meta property="og:image" content="https://clarela.app/assets/social.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0F0E0D" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="assets/fonts/schibsted-grotesk-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="assets/site.css" />
+    <!-- /shared:head -->
+
+    <title>Install Clarela · Clarela</title>
+    <meta
+      name="description"
+      content="Install Clarela on your Mac in three steps. It is free. Also: how to open it again, update it and remove it."
+    />
+
+    <meta property="og:title" content="Install Clarela · Clarela" />
+    <meta
+      property="og:description"
+      content="Install Clarela on your Mac in three steps. It is free. Also: how to open it again, update it and remove it."
+    />
+    <meta property="og:url" content="https://clarela.app/install.html" />
+  </head>
+  <body>
+    <!-- shared:header -->
+    <div class="night topbar">
+      <header>
+        <div class="wrap">
+          <a class="logo" href="./#top"
+            ><svg viewBox="0 0 100 100" width="30" height="30" aria-hidden="true">
+              <defs>
+                <linearGradient id="s1a" x1=".1" y1="0" x2=".85" y2="1">
+                  <stop offset="0" stop-color="#FBD98F" />
+                  <stop offset=".45" stop-color="#F0A83A" />
+                  <stop offset="1" stop-color="#C6741E" />
+                </linearGradient>
+                <linearGradient id="s1b" x1="0" y1="0" x2=".8" y2="1">
+                  <stop offset="0" stop-color="#F5C55F" />
+                  <stop offset="1" stop-color="#C6741E" />
+                </linearGradient>
+              </defs>
+              <path d="M20,-2 L44,-2 L92,102 L56,102 Z" fill="url(#s1a)" />
+              <path d="M-4,-2 L8,-2 L42,102 L26,102 Z" fill="url(#s1b)" opacity=".5" />
+              <path d="M58,-2 L64,-2 L106,102 L94,102 Z" fill="url(#s1b)" opacity=".3" /></svg
+            >clarela</a
+          >
+          <nav aria-label="Main">
+            <a href="how-it-works.html">How it works</a><a href="./#providers">Providers</a
+            ><a href="on-request.html">On request</a><a href="./#private">Privacy</a
+            ><a href="install.html" aria-current="page">Install</a>
+          </nav>
+        </div>
+      </header>
+    </div>
+    <!-- /shared:header -->
+    <main class="page">
+      <div class="night pagehead">
+        <div class="wrap">
+          <h1>Install Clarela.</h1>
+          <p class="lead">
+            Clarela is free and made for Mac. You install it in three steps. Each step is a line or two that you type
+            into Terminal, the Mac’s command window.
+          </p>
+        </div>
+      </div>
+      <section class="p">
+        <div class="wrap prose">
+          <h2>What you need</h2>
+          <ul>
+            <li><b>A Mac</b> with the current macOS.</li>
+            <li>
+              <b>Node.js</b>, which is free. Get the latest version from
+              <a href="https://nodejs.org/en/download" rel="noopener">nodejs.org</a>.
+            </li>
+            <li><b>Apple’s command line tools</b>, which are also free. You install them in step 1.</li>
+          </ul>
+          <ol class="steps light">
+            <li>
+              <h3>Get your Mac ready</h3>
+              <p>Open Terminal and type this line to install Apple’s tools:</p>
+              <pre>xcode-select --install</pre>
+            </li>
+            <li>
+              <h3>Copy Clarela and set it up</h3>
+              <p>This copies the code to your Mac and fetches what it needs to run.</p>
+              <pre>
+git clone https://github.com/Clarela/app-macos.git
+cd app-macos
+npm ci --omit=dev</pre>
+            </li>
+            <li>
+              <h3>Build it and open it</h3>
+              <p>Clarela opens in its own window. Closing the window stops the app.</p>
+              <pre>
+npm run build
+npm run app</pre>
+            </li>
+          </ol>
+
+          <h2>Open Clarela again</h2>
+          <p>To open Clarela another day, open Terminal, go to the folder you copied it to, and type:</p>
+          <pre>npm run app</pre>
+
+          <h2>Updates</h2>
+          <p>
+            Clarela looks for a newer version each time it opens. When there is one, it tells you, and you choose
+            <b>Update and restart</b>. Nothing is downloaded until you choose. You can turn this check off.
+          </p>
+
+          <h2 id="remove">Remove Clarela</h2>
+          <p>
+            First open Settings in Clarela, go to “On this device” and delete what is kept. Then delete the
+            <code>app-macos</code> folder. There is nothing to cancel, because you never had an account with us.
+          </p>
+
+          <h2>Coming</h2>
+          <p>A signed download is coming, and an iPad app is being built.</p>
+
+          <h2>Where next</h2>
+          <div class="cta onward">
+            <a class="btn dark" href="./#providers">Check your providers</a
+            ><a class="btn ghost" href="on-request.html">Providers on request</a
+            ><a class="btn ghost" href="how-it-works.html">How Clarela works</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- shared:footer -->
+    <footer class="night">
+      <div class="wrap">
+        <span class="logo" style="font-size: 18px"
+          ><svg viewBox="0 0 100 100" width="20" height="20" aria-hidden="true">
+            <defs>
+              <linearGradient id="m2a" x1=".1" y1="0" x2=".85" y2="1">
+                <stop offset="0" stop-color="#FBD98F" />
+                <stop offset=".45" stop-color="#F0A83A" />
+                <stop offset="1" stop-color="#C6741E" />
+              </linearGradient>
+              <linearGradient id="m2b" x1="0" y1="0" x2=".8" y2="1">
+                <stop offset="0" stop-color="#F5C55F" />
+                <stop offset="1" stop-color="#C6741E" />
+              </linearGradient>
+            </defs>
+            <path d="M20,-2 L44,-2 L92,102 L56,102 Z" fill="url(#m2a)" />
+            <path d="M-4,-2 L8,-2 L42,102 L26,102 Z" fill="url(#m2b)" opacity=".5" />
+            <path d="M58,-2 L64,-2 L106,102 L94,102 Z" fill="url(#m2b)" opacity=".3" /></svg
+          >clarela</span
+        >
+        <nav aria-label="Footer">
+          <a href="how-it-works.html">How it works</a><a href="./#providers">Providers</a
+          ><a href="on-request.html">Providers on request</a><a href="./#private">Privacy</a
+          ><a href="install.html" aria-current="page">Install</a
+          ><a href="https://github.com/Clarela/app-macos" rel="noopener">Code on GitHub</a>
+        </nav>
+        <p>Independent. Not affiliated with any provider. Not financial advice.</p>
+      </div>
+    </footer>
+    <!-- /shared:footer -->
+  </body>
+</html>

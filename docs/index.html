@@ -1,0 +1,1371 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- shared:head -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Clarela" />
+    <meta property="og:image" content="https://clarela.app/assets/social.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0F0E0D" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="assets/fonts/schibsted-grotesk-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="assets/site.css" />
+    <!-- /shared:head -->
+
+    <title>Clarela: your investments, pensions and savings in one place</title>
+    <meta
+      name="description"
+      content="A free Mac app that shows your investments, pensions and savings in one private list. No Clarela account, nothing sent to us, and it can’t move your money."
+    />
+
+    <meta property="og:title" content="Clarela: your investments, pensions and savings in one place" />
+    <meta
+      property="og:description"
+      content="A free Mac app that shows your investments, pensions and savings in one private list. No Clarela account, nothing sent to us, and it can’t move your money."
+    />
+    <meta property="og:url" content="https://clarela.app/" />
+  </head>
+  <body>
+    <!-- shared:header -->
+    <div class="night topbar">
+      <header>
+        <div class="wrap">
+          <a class="logo" href="./#top"
+            ><svg viewBox="0 0 100 100" width="30" height="30" aria-hidden="true">
+              <defs>
+                <linearGradient id="s1a" x1=".1" y1="0" x2=".85" y2="1">
+                  <stop offset="0" stop-color="#FBD98F" />
+                  <stop offset=".45" stop-color="#F0A83A" />
+                  <stop offset="1" stop-color="#C6741E" />
+                </linearGradient>
+                <linearGradient id="s1b" x1="0" y1="0" x2=".8" y2="1">
+                  <stop offset="0" stop-color="#F5C55F" />
+                  <stop offset="1" stop-color="#C6741E" />
+                </linearGradient>
+              </defs>
+              <path d="M20,-2 L44,-2 L92,102 L56,102 Z" fill="url(#s1a)" />
+              <path d="M-4,-2 L8,-2 L42,102 L26,102 Z" fill="url(#s1b)" opacity=".5" />
+              <path d="M58,-2 L64,-2 L106,102 L94,102 Z" fill="url(#s1b)" opacity=".3" /></svg
+            >clarela</a
+          >
+          <nav aria-label="Main">
+            <a href="how-it-works.html">How it works</a><a href="./#providers">Providers</a
+            ><a href="on-request.html">On request</a><a href="./#private">Privacy</a><a href="install.html">Install</a>
+          </nav>
+        </div>
+      </header>
+    </div>
+    <!-- /shared:header -->
+    <div id="top"></div>
+    <div class="night whobar" id="whobar">
+      <div class="wrap">
+        <p class="whoslabel">
+          Clarela is a free Mac app that shows all your investments, pensions and savings in one place.
+        </p>
+        <p class="whosask" id="wl">
+          <b>Who sounds most like you?</b> Pick one. Everything below changes to their story.
+        </p>
+        <div class="whos" id="whos" role="group" aria-labelledby="wl">
+          <button type="button" data-who="alex" aria-pressed="false">
+            <svg class="av2" viewBox="0 0 64 64" width="44" height="44" aria-hidden="true">
+              <clipPath id="c-alex-44"><circle cx="32" cy="32" r="32" /></clipPath>
+              <g clip-path="url(#c-alex-44)">
+                <rect width="64" height="64" fill="#BFDCE4" />
+                <path d="M7 66c0-14 11-20 25-20s25 6 25 20z" fill="#2E8FA8" />
+                <rect x="27" y="37" width="10" height="11" rx="4" fill="#E0B48C" />
+                <circle cx="20.5" cy="29.5" r="2.4" fill="#F0C9A4" />
+                <circle cx="43.5" cy="29.5" r="2.4" fill="#F0C9A4" />
+                <ellipse cx="32" cy="28" rx="11.5" ry="13.2" fill="#F0C9A4" />
+                <path
+                  d="M19.5 28c-2-11 4-18 13-18 9 0 14 6 12 17-2-4-4-6-7-7-4 2-10 3-14 2-2 1-3 3-4 6z"
+                  fill="#6B4A2E"
+                />
+                <path d="M22 47c3 5 17 5 20 0" fill="none" stroke="#1F6E84" stroke-width="2.5" stroke-linecap="round" />
+                <circle cx="27" cy="29" r="1.4" fill="#2B2018" />
+                <circle cx="37" cy="29" r="1.4" fill="#2B2018" />
+                <path d="M27.5 35q4.5 3.6 9 0" fill="none" stroke="#2B2018" stroke-width="1.5" stroke-linecap="round" />
+              </g></svg
+            ><span><small>Lukas, late 20s</small><b>What do I really own?</b></span>
+          </button>
+          <button type="button" data-who="sam" aria-pressed="true">
+            <svg class="av2" viewBox="0 0 64 64" width="44" height="44" aria-hidden="true">
+              <clipPath id="c-sam-44"><circle cx="32" cy="32" r="32" /></clipPath>
+              <g clip-path="url(#c-sam-44)">
+                <rect width="64" height="64" fill="#E3D3EA" />
+                <path d="M17 46V28C17 17 23.5 10 32 10s15 7 15 18v18c0 3-7 3-7 0H24c0 3-7 3-7 0z" fill="#2B2018" />
+                <path d="M7 66c0-14 11-20 25-20s25 6 25 20z" fill="#7A498E" />
+                <rect x="27" y="37" width="10" height="11" rx="4" fill="#B57B50" />
+                <circle cx="20.5" cy="29.5" r="2.4" fill="#C98F62" />
+                <circle cx="43.5" cy="29.5" r="2.4" fill="#C98F62" />
+                <ellipse cx="32" cy="28" rx="11.5" ry="13.2" fill="#C98F62" />
+                <path d="M20 28c0-10 5-15.5 12-15.5S44 18 44 28c-4-1-8-4-10.5-8.5C31 24 26 27 20 28z" fill="#2B2018" />
+                <circle cx="20.3" cy="34" r="1.3" fill="#F8F7F4" />
+                <circle cx="43.7" cy="34" r="1.3" fill="#F8F7F4" />
+                <circle cx="27" cy="29" r="1.4" fill="#2B2018" />
+                <circle cx="37" cy="29" r="1.4" fill="#2B2018" />
+                <path d="M27.5 35q4.5 3.6 9 0" fill="none" stroke="#2B2018" stroke-width="1.5" stroke-linecap="round" />
+              </g></svg
+            ><span><small>Emma, late 30s</small><b>Where is everything?</b></span>
+          </button>
+          <button type="button" data-who="jo" aria-pressed="false">
+            <svg class="av2" viewBox="0 0 64 64" width="44" height="44" aria-hidden="true">
+              <clipPath id="c-jo-44"><circle cx="32" cy="32" r="32" /></clipPath>
+              <g clip-path="url(#c-jo-44)">
+                <rect width="64" height="64" fill="#D9DFC9" />
+                <path d="M7 66c0-14 11-20 25-20s25 6 25 20z" fill="#5F7046" />
+                <rect x="27" y="37" width="10" height="11" rx="4" fill="#D9AC88" />
+                <circle cx="20.5" cy="29.5" r="2.4" fill="#EBC2A0" />
+                <circle cx="43.5" cy="29.5" r="2.4" fill="#EBC2A0" />
+                <ellipse cx="32" cy="28" rx="11.5" ry="13.2" fill="#EBC2A0" />
+                <path
+                  d="M20.5 26c-.500-9 4.5-14.5 11.5-14.5S44 17 43.5 26c-2-4-5-6.5-11.5-6.5S22.5 22 20.5 26z"
+                  fill="#8E8A84"
+                />
+                <path
+                  d="M22.5 35c1 6 5 9 9.5 9s8.5-3 9.5-9c-3 3-6 4-9.5 4s-6.5-1-9.5-4z"
+                  fill="#8E8A84"
+                  opacity=".35"
+                />
+                <g fill="none" stroke="#2B2825" stroke-width="1.4">
+                  <rect x="22.8" y="25.8" width="8" height="6.4" rx="2.6" />
+                  <rect x="33.2" y="25.8" width="8" height="6.4" rx="2.6" />
+                  <path d="M30.8 28.6h2.4" />
+                </g>
+                <path d="M27 46l5 5 5-5" fill="none" stroke="#F8F7F4" stroke-width="2" stroke-linejoin="round" />
+                <circle cx="27" cy="29" r="1.4" fill="#2B2018" />
+                <circle cx="37" cy="29" r="1.4" fill="#2B2018" />
+                <path d="M27.5 35q4.5 3.6 9 0" fill="none" stroke="#2B2018" stroke-width="1.5" stroke-linecap="round" />
+              </g></svg
+            ><span><small>David, late 40s</small><b>When can I use my money?</b></span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <main>
+      <div class="who" data-who="alex" hidden>
+        <div class="night hero">
+          <div class="wrap">
+            <div class="top">
+              <h1>So many apps. What do you own?</h1>
+              <div>
+                <p class="lead">
+                  A fund in one app, the same fund in another, savings at the bank. Clarela is a free Mac app that reads
+                  them all into one list and shows what you really own across every account. Ask your own AI, and it
+                  looks inside the funds too: how much is in shares or bonds, in which parts of the world, and in which
+                  currencies.
+                </p>
+                <div class="cta">
+                  <a class="btn a" href="#see-alex">Explore the app</a
+                  ><a class="btn b" href="install.html">How to install</a>
+                </div>
+                <p class="trust">Runs only on your device. Can’t touch your money. Free!</p>
+              </div>
+            </div>
+            <p class="bio">
+              <svg class="av2" viewBox="0 0 64 64" width="60" height="60" aria-hidden="true">
+                <clipPath id="c-alex-60"><circle cx="32" cy="32" r="32" /></clipPath>
+                <g clip-path="url(#c-alex-60)">
+                  <rect width="64" height="64" fill="#BFDCE4" />
+                  <path d="M7 66c0-14 11-20 25-20s25 6 25 20z" fill="#2E8FA8" />
+                  <rect x="27" y="37" width="10" height="11" rx="4" fill="#E0B48C" />
+                  <circle cx="20.5" cy="29.5" r="2.4" fill="#F0C9A4" />
+                  <circle cx="43.5" cy="29.5" r="2.4" fill="#F0C9A4" />
+                  <ellipse cx="32" cy="28" rx="11.5" ry="13.2" fill="#F0C9A4" />
+                  <path
+                    d="M19.5 28c-2-11 4-18 13-18 9 0 14 6 12 17-2-4-4-6-7-7-4 2-10 3-14 2-2 1-3 3-4 6z"
+                    fill="#6B4A2E"
+                  />
+                  <path
+                    d="M22 47c3 5 17 5 20 0"
+                    fill="none"
+                    stroke="#1F6E84"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                  />
+                  <circle cx="27" cy="29" r="1.4" fill="#2B2018" />
+                  <circle cx="37" cy="29" r="1.4" fill="#2B2018" />
+                  <path
+                    d="M27.5 35q4.5 3.6 9 0"
+                    fill="none"
+                    stroke="#2B2018"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                </g></svg
+              ><span
+                ><b>Lukas, 28, Berlin.</b><br />Pays into funds every month, in whichever app looked best that
+                year.</span
+              >
+            </p>
+            <div id="st-alex">
+              <div class="sw">
+                <div class="out" aria-live="polite"><small></small><strong></strong></div>
+                <div class="tog" role="group" aria-label="Arrange Lukas’s holdings"></div>
+              </div>
+              <div class="stage"></div>
+              <div
+                class="mix"
+                id="mix"
+                role="img"
+                aria-label="Lukas’s combined mix by asset type, region and currency"
+              ></div>
+            </div>
+          </div>
+        </div>
+
+        <section id="see-alex" class="p">
+          <div class="wrap two" style="align-items: center">
+            <div class="stack">
+              <h2>Did your money grow, or did you just pay in?</h2>
+              <p class="lead">
+                When you pay in every month, the total always goes up, so it tells you very little. Every week Clarela
+                writes you a short briefing. It shows how much your accounts changed, and what the market did to each
+                holding, with the money you paid in left out.
+              </p>
+              <p class="lead">It’s worked out on your device only - no AI or cloud account needed.</p>
+            </div>
+            <figure>
+              <div
+                class="week"
+                id="wk"
+                role="img"
+                aria-label="Briefing card: up 187 euros since Monday 7 December across 3 accounts, with the market move of each fund listed, from plus 33 euros to minus 4 euros"
+              >
+                <div class="wh">
+                  <b>This week's briefing</b>
+                </div>
+                <div class="wcols">
+                  <div>
+                    <div class="up num">Up €187</div>
+                    <p style="color: var(--ink-2)">
+                      What you added or reinvested and what markets did are shown apart only when this device can tell
+                      them apart.
+                    </p>
+                    <p style="margin-top: 8px; color: var(--ink-2)">No market move: Savings account.</p>
+                    <p style="margin-top: 10px; color: #6f6a63; font-size: 13px">Across 3 accounts</p>
+                  </div>
+                  <div>
+                    <div class="wk num">
+                      <span><b>€31,813</b> on Mon 7 Dec</span><span><b>€32,000</b> on Mon 14 Dec</span>
+                    </div>
+                    <div class="mv num">
+                      <b>Market moves</b>
+                      <div>
+                        <span>All-World index fund</span><i><u style="width: 100%"></u></i><em class="g">+€33</em>
+                      </div>
+                      <div>
+                        <span>S&amp;P 500 index fund</span><i><u style="width: 58%"></u></i><em class="g">+€10</em>
+                      </div>
+                      <div>
+                        <span>Tech fund</span><i><u style="width: 29%"></u></i><em>−€4</em>
+                      </div>
+                      <div>
+                        <span>Euro bond fund</span><i><u style="width: 20%"></u></i><em>−€2</em>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="wf">
+                  <span class="num">From the data read on Mon 14 Dec, 07:42 CET</span
+                  ><span class="wfb"><span class="lk">Turn off</span></span>
+                </div>
+              </div>
+              <figcaption class="cap">
+                Lukas paid in €150 this week, so most of the €187 increase in value is his own money. The markets added
+                €37.
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="p sheet">
+          <div class="wrap two appgrid">
+            <div class="stack">
+              <h2>Got a question? Ask with your own AI.</h2>
+              <p class="lead">
+                Ask about your money in plain words: what you really own, how it is spread, what a fall in shares would
+                do. Your device does every sum, and the AI writes the answer.
+              </p>
+              <p class="lead">
+                AI features are off until you turn them on. You connect an AI service of your own, such as Mistral,
+                Anthropic, OpenAI and others. Clarela talks to them straight from your device. There is no Clarela
+                server in the middle or any middleman - just you and your AI provider.
+              </p>
+              <p class="lead">
+                When you press <button type="button" class="send">Send</button>, the service gets your question and the
+                names of your providers, accounts and holdings, with percentages. To look inside a fund, it gets the
+                fund’s name and ID code. Holding amounts go only if you choose that option; otherwise, they are turned
+                off by default.<br />
+                Credentials, full account numbers, and your holding historical values stay on your device only.
+              </p>
+              <p class="lead">You can read exactly what was sent in the logs at any point.</p>
+            </div>
+            <figure>
+              <div class="win">
+                <div class="bar"><i></i><i></i><i></i></div>
+                <div class="tabs">
+                  <div><span>Holdings</span><span>When</span><span class="on">Ask</span></div>
+                </div>
+                <div class="scr">
+                  <b style="font-size: 18px">Ask about all 3 accounts</b>
+                  <p style="color: var(--ink-2)">Your device does every sum. Mistral explains the results.</p>
+                  <div class="rail" id="rail" role="group" aria-label="Parts of the Ask screen">
+                    <button type="button" data-v="ov">Overview</button
+                    ><button type="button" data-v="week">This week</button
+                    ><button type="button" data-v="open">How much can you take now</button
+                    ><button type="button" data-v="own">What you really own</button>
+                  </div>
+                  <div id="tiles">
+                    <div data-t="week" id="wk2"></div>
+                    <div class="card" data-t="open">
+                      <h4>How much can you take now</h4>
+                      <small>How much do I have access to spend this year?</small>
+                      <div class="mbar" style="margin: 10px 0 8px; gap: 1px">
+                        <i style="flex: 13960; background: #f5c55f"></i><i style="flex: 12840; background: #f5c55f"></i
+                        ><i style="flex: 5200; background: #f5c55f"></i>
+                      </div>
+                      <small>Open now · 3 accounts</small><b class="num" style="display: block">€32,000</b>
+                      <div class="askthis">
+                        <button type="button" data-q="If I needed money this year, how much could I get at?">
+                          Ask this
+                        </button>
+                      </div>
+                    </div>
+                    <div class="card" data-t="own">
+                      <h4>What you really own</h4>
+                      <div id="ownc">
+                        <div class="mixrow">
+                          <span>Asset type</span>
+                          <div class="mbar">
+                            <i style="flex: 75; background: #8935f4"></i><i style="flex: 18; background: #5d5952"></i
+                            ><i style="flex: 7; background: #948131"></i>
+                          </div>
+                          <small>Shares <b>75%</b></small>
+                        </div>
+                      </div>
+                      <div id="ownf" hidden>
+                        <small>Your mix across all 3 accounts</small>
+                        <div class="ownf">
+                          <div>
+                            <div class="mixrow">
+                              <span>Asset type</span>
+                              <div class="mbar">
+                                <i style="flex: 75; background: #8935f4"></i
+                                ><i style="flex: 18; background: #5d5952"></i
+                                ><i style="flex: 7; background: #948131"></i>
+                              </div>
+                              <small>Shares <b>75%</b> · Cash <b>18%</b> · Bonds <b>7%</b></small>
+                            </div>
+                            <div class="mixrow">
+                              <span>Region</span>
+                              <div class="mbar">
+                                <i style="flex: 53; background: #8935f4"></i
+                                ><i style="flex: 32; background: #948131"></i
+                                ><i style="flex: 9; background: #7a498e"></i
+                                ><i style="flex: 6; background: #00a0cb"></i>
+                              </div>
+                              <small
+                                >North America <b>53%</b> · Europe <b>32%</b> · Other <b>9%</b> · Emerging markets
+                                <b>6%</b></small
+                              >
+                            </div>
+                            <div class="mixrow">
+                              <span>Currency</span>
+                              <div class="mbar">
+                                <i style="flex: 53; background: #8935f4"></i
+                                ><i style="flex: 29; background: #948131"></i
+                                ><i style="flex: 14; background: #7a498e"></i
+                                ><i style="flex: 4; background: #00a0cb"></i>
+                              </div>
+                              <small>USD <b>53%</b> · EUR <b>29%</b> · Other <b>14%</b> · JPY <b>4%</b></small>
+                            </div>
+                          </div>
+                          <div class="lh">
+                            <small><b>Largest holding</b></small
+                            ><strong class="num">55%</strong>
+                            <p>of everything is <b>All-World index fund</b>, held in 2 accounts.</p>
+                            <div class="num"><span>Trading 212</span><span>€11,200</span></div>
+                            <div class="num"><span>DEGIRO</span><span>€6,400</span></div>
+                          </div>
+                        </div>
+                        <div class="accs num">
+                          <div>
+                            <b>Trading 212</b>€13,960
+                            <div class="mbar">
+                              <i style="flex: 13400; background: #8935f4"></i
+                              ><i style="flex: 560; background: #5d5952"></i>
+                            </div>
+                            <span><i style="background: #8935f4"></i>Shares €13,400</span
+                            ><span><i style="background: #5d5952"></i>Cash €560</span>
+                          </div>
+                          <div>
+                            <b>DEGIRO</b>€12,840
+                            <div class="mbar">
+                              <i style="flex: 10600; background: #8935f4"></i
+                              ><i style="flex: 2240; background: #948131"></i>
+                            </div>
+                            <span><i style="background: #8935f4"></i>Shares €10,600</span
+                            ><span><i style="background: #948131"></i>Bonds €2,240</span>
+                          </div>
+                          <div>
+                            <b>comdirect bank</b>€5,200
+                            <div class="mbar"><i style="flex: 1; background: #5d5952"></i></div>
+                            <span><i style="background: #5d5952"></i>Cash €5,200</span>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="askthis"><button type="button" data-q="What do I really own?">Ask this</button></div>
+                    </div>
+                  </div>
+                  <div class="qs" id="qs" role="group" aria-label="Suggested questions"></div>
+                  <div id="conv" aria-live="polite" hidden></div>
+                  <div class="comp">
+                    <input type="text" id="q" aria-label="Your question" placeholder="Ask about your accounts…" />
+                    <div>
+                      <label><input type="checkbox" id="amt" /> Include amounts this time</label
+                      ><button type="button" class="send" id="send">Send</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <figcaption class="cap">Try the demo: pick a question and press Send.</figcaption>
+            </figure>
+          </div>
+        </section>
+      </div>
+
+      <div class="who" data-who="sam">
+        <div class="night hero">
+          <div class="wrap">
+            <div class="top">
+              <h1>Your money is all over the place.</h1>
+              <div>
+                <p class="lead">
+                  An ISA in one app. A pension from two jobs ago. Euros from when you lived abroad. Clarela is a free
+                  Mac app that brings it into one private list, and shows what you can use now and what’s locked until
+                  later.
+                </p>
+                <div class="cta">
+                  <a class="btn a" href="#see-sam">Explore the app</a
+                  ><a class="btn b" href="install.html">How to install</a>
+                </div>
+                <p class="trust">Runs only on your device. Can’t touch your money. Free!</p>
+              </div>
+            </div>
+            <p class="bio">
+              <svg class="av2" viewBox="0 0 64 64" width="60" height="60" aria-hidden="true">
+                <clipPath id="c-sam-60"><circle cx="32" cy="32" r="32" /></clipPath>
+                <g clip-path="url(#c-sam-60)">
+                  <rect width="64" height="64" fill="#E3D3EA" />
+                  <path d="M17 46V28C17 17 23.5 10 32 10s15 7 15 18v18c0 3-7 3-7 0H24c0 3-7 3-7 0z" fill="#2B2018" />
+                  <path d="M7 66c0-14 11-20 25-20s25 6 25 20z" fill="#7A498E" />
+                  <rect x="27" y="37" width="10" height="11" rx="4" fill="#B57B50" />
+                  <circle cx="20.5" cy="29.5" r="2.4" fill="#C98F62" />
+                  <circle cx="43.5" cy="29.5" r="2.4" fill="#C98F62" />
+                  <ellipse cx="32" cy="28" rx="11.5" ry="13.2" fill="#C98F62" />
+                  <path
+                    d="M20 28c0-10 5-15.5 12-15.5S44 18 44 28c-4-1-8-4-10.5-8.5C31 24 26 27 20 28z"
+                    fill="#2B2018"
+                  />
+                  <circle cx="20.3" cy="34" r="1.3" fill="#F8F7F4" />
+                  <circle cx="43.7" cy="34" r="1.3" fill="#F8F7F4" />
+                  <circle cx="27" cy="29" r="1.4" fill="#2B2018" />
+                  <circle cx="37" cy="29" r="1.4" fill="#2B2018" />
+                  <path
+                    d="M27.5 35q4.5 3.6 9 0"
+                    fill="none"
+                    stroke="#2B2018"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                </g></svg
+              ><span
+                ><b>Emma, 38, London.</b><br />Several old workplace pensions, three European countries, a mortgage for
+                a flat, backing her friend's start-up, and far too many credentials.</span
+              >
+            </p>
+            <div id="st-sam">
+              <div class="sw">
+                <div class="out" aria-live="polite"><small></small><strong></strong></div>
+                <div class="tog" role="group" aria-label="Arrange Emma’s accounts"></div>
+              </div>
+              <div class="stage"></div>
+            </div>
+          </div>
+        </div>
+
+        <section id="see-sam" class="p">
+          <div class="wrap two appgrid">
+            <div class="stack">
+              <h2>One list. One timeline.</h2>
+              <p class="lead">
+                Clarela reads your accounts from your providers. You add what they can’t see, like your home, your
+                mortgage or cash at another bank.
+              </p>
+              <p class="lead">
+                The <i>When</i> screen then places each account in the year you can use it. Each currency has a timeline
+                of its own.
+              </p>
+              <p class="lead">
+                Got a question about it all? The Ask tab answers it with your own AI, which stays off until you turn it
+                on.
+              </p>
+            </div>
+            <figure>
+              <div class="win">
+                <div class="bar"><i></i><i></i><i></i></div>
+                <div class="tabs">
+                  <div role="tablist" aria-label="App screens">
+                    <button role="tab" type="button" id="t1" aria-controls="p1" aria-selected="true">Holdings</button
+                    ><button role="tab" type="button" id="t2" aria-controls="p2" aria-selected="false">When</button>
+                  </div>
+                </div>
+                <div class="scr" id="p1" role="tabpanel" aria-labelledby="t1">
+                  <div class="split">
+                    <span class="big num">£263,716</span
+                    ><span
+                      ><b class="num">£154,516</b> from 8 providers<br /><b class="num">£109,200</b> your entries</span
+                    >
+                  </div>
+                  <div class="hgrid">
+                    <div class="h">
+                      <h4>Trading 212</h4>
+                      <div class="hc">
+                        <div><b>Stocks ISA</b></div>
+                        <span class="hv"
+                          ><svg class="spk" viewBox="0 0 112 22" width="84" height="16.5" aria-hidden="true">
+                            <path
+                              d="M3.0 14 L14.8 13 L26.6 15 L38.3 11 L50.1 12 L61.9 9 L73.7 10 L85.4 7 L97.2 8 L109.0 5"
+                              fill="none"
+                              stroke="#6f6a63"
+                              stroke-width="1.25"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            />
+                            <circle cx="109.0" cy="5" r="2.4" fill="#6f6a63" /></svg
+                          ><b class="num">£31,400</b></span
+                        >
+                      </div>
+                    </div>
+                    <div class="h">
+                      <h4>Moneybox</h4>
+                      <div class="hc">
+                        <div><b>Cash ISA</b></div>
+                        <span class="hv"
+                          ><svg class="spk" viewBox="0 0 112 22" width="84" height="16.5" aria-hidden="true">
+                            <path
+                              d="M3.0 12 L14.8 12 L26.6 11 L38.3 11 L50.1 10 L61.9 10 L73.7 9 L85.4 9 L97.2 8 L109.0 8"
+                              fill="none"
+                              stroke="#6f6a63"
+                              stroke-width="1.25"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            />
+                            <circle cx="109.0" cy="8" r="2.4" fill="#6f6a63" /></svg
+                          ><b class="num">£9,800</b></span
+                        >
+                      </div>
+                    </div>
+                    <div class="h">
+                      <h4>DEGIRO</h4>
+                      <div class="hc">
+                        <div><b>Investment account</b></div>
+                        <span class="hv"
+                          ><svg class="spk" viewBox="0 0 112 22" width="84" height="16.5" aria-hidden="true">
+                            <path
+                              d="M3.0 9 L14.8 12 L26.6 10 L38.3 14 L50.1 11 L61.9 9 L73.7 12 L85.4 8 L97.2 10 L109.0 7"
+                              fill="none"
+                              stroke="#6f6a63"
+                              stroke-width="1.25"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            />
+                            <circle cx="109.0" cy="7" r="2.4" fill="#6f6a63" /></svg
+                          ><b class="num">€18,600</b></span
+                        >
+                      </div>
+                    </div>
+                    <div class="h">
+                      <h4>MeDirect</h4>
+                      <div class="hc">
+                        <div><b>Fixed-term deposit</b><span class="av">Accessible from 2028</span></div>
+                        <span class="hv"
+                          ><svg class="spk" viewBox="0 0 112 22" width="84" height="16.5" aria-hidden="true">
+                            <path
+                              d="M3.0 15 L14.8 15 L26.6 15 L38.3 15 L50.1 10 L61.9 10 L73.7 10 L85.4 10 L97.2 10 L109.0 10"
+                              fill="none"
+                              stroke="#6f6a63"
+                              stroke-width="1.25"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            />
+                            <circle cx="109.0" cy="10" r="2.4" fill="#6f6a63" /></svg
+                          ><b class="num">€12,000</b></span
+                        >
+                      </div>
+                    </div>
+                    <div class="h">
+                      <h4>PensionBee</h4>
+                      <div class="hc">
+                        <div><b>Pension</b><span class="av">Accessible from 2045</span></div>
+                        <span class="hv"
+                          ><svg class="spk" viewBox="0 0 112 22" width="84" height="16.5" aria-hidden="true">
+                            <path
+                              d="M3.0 16 L14.8 14 L26.6 15 L38.3 12 L50.1 13 L61.9 11 L73.7 9 L85.4 10 L97.2 7 L109.0 6"
+                              fill="none"
+                              stroke="#6f6a63"
+                              stroke-width="1.25"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            />
+                            <circle cx="109.0" cy="6" r="2.4" fill="#6f6a63" /></svg
+                          ><b class="num">£38,700</b></span
+                        >
+                      </div>
+                    </div>
+                    <div class="h">
+                      <h4>interactive investor</h4>
+                      <div class="hc">
+                        <div><b>SIPP</b><span class="av">Accessible from 2045</span></div>
+                        <span class="hv"
+                          ><svg class="spk" viewBox="0 0 112 22" width="84" height="16.5" aria-hidden="true">
+                            <path
+                              d="M3.0 13 L14.8 11 L26.6 12 L38.3 10 L50.1 12 L61.9 9 L73.7 10 L85.4 8 L97.2 9 L109.0 6"
+                              fill="none"
+                              stroke="#6f6a63"
+                              stroke-width="1.25"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            />
+                            <circle cx="109.0" cy="6" r="2.4" fill="#6f6a63" /></svg
+                          ><b class="num">£21,300</b></span
+                        >
+                      </div>
+                    </div>
+                    <div class="h">
+                      <h4>Carta</h4>
+                      <div class="hc">
+                        <div><b>Share options</b><span class="av x">Accessible only at an exit</span></div>
+                        <span class="hv"
+                          ><svg class="spk" viewBox="0 0 112 22" width="84" height="16.5" aria-hidden="true">
+                            <path
+                              d="M3.0 11 L14.8 11 L26.6 11 L38.3 11 L50.1 11 L61.9 11 L73.7 7 L85.4 7 L97.2 7 L109.0 7"
+                              fill="none"
+                              stroke="#6f6a63"
+                              stroke-width="1.25"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            />
+                            <circle cx="109.0" cy="7" r="2.4" fill="#6f6a63" /></svg
+                          ><b class="num">£24,000</b></span
+                        >
+                      </div>
+                    </div>
+                    <div class="h">
+                      <h4>Crowdcube</h4>
+                      <div class="hc">
+                        <div><b>Shares</b><span class="av x">Accessible only at an exit</span></div>
+                        <span class="hv"
+                          ><svg class="spk" viewBox="0 0 112 22" width="84" height="16.5" aria-hidden="true">
+                            <path
+                              d="M3.0 10 L14.8 10 L26.6 10 L38.3 10 L50.1 10 L61.9 10 L73.7 10 L85.4 10 L97.2 10 L109.0 10"
+                              fill="none"
+                              stroke="#6f6a63"
+                              stroke-width="1.25"
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                            />
+                            <circle cx="109.0" cy="10" r="2.4" fill="#6f6a63" /></svg
+                          ><b class="num">£3,000</b></span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                  <div class="h"><h4>Your manual entries</h4></div>
+                  <div class="ent">
+                    <small>Typed by you · not reported by any provider</small>
+                    <div>
+                      <span>Our flat</span><span class="num"><b>£415,000</b><span class="yours">Manual</span></span>
+                    </div>
+                    <div>
+                      <span>Repayment mortgage</span
+                      ><span class="num"><b>-£312,000</b><span class="yours">Manual</span></span>
+                    </div>
+                    <div>
+                      <span>Joint current account</span
+                      ><span class="num"><b>£6,200</b><span class="yours">Manual</span></span>
+                    </div>
+                  </div>
+                </div>
+                <div class="scr" id="p2" role="tabpanel" aria-labelledby="t2" hidden>
+                  <p>
+                    <b style="color: var(--ink)">This is not a forecast.</b> Values reported today are placed by when
+                    they become reachable.
+                  </p>
+                  <div class="cur">
+                    <b>GBP</b
+                    ><span
+                      >You can opt in to share your birth year (e.g. 1988), so Clarela can estimate your pension
+                      age</span
+                    >
+                  </div>
+                  <div class="lad">
+                    <div class="rung">
+                      <div><b>Today</b><small>age 38</small></div>
+                      <div>
+                        <div class="line">
+                          <i class="dot today"></i>
+                          <div class="ln">Trading 212 · Stocks ISA</div>
+                          <div class="lv"><b>£31,400</b></div>
+                        </div>
+                        <div class="line">
+                          <i class="dot today"></i>
+                          <div class="ln">Moneybox · Cash ISA</div>
+                          <div class="lv"><b>£9,800</b></div>
+                        </div>
+                        <div class="line">
+                          <i class="dot today"></i>
+                          <div class="ln">Cash at a bank · Joint current account</div>
+                          <div class="lv"><b>£6,200</b><span class="yours">Manual</span></div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="rung">
+                      <div><b>2045</b><small>age 57</small></div>
+                      <div>
+                        <div class="line">
+                          <i class="dot next"></i>
+                          <div class="ln">PensionBee · Pension</div>
+                          <div class="lv"><b>£38,700</b></div>
+                        </div>
+                        <div class="line">
+                          <i class="dot next"></i>
+                          <div class="ln">interactive investor · SIPP</div>
+                          <div class="lv"><b>£21,300</b></div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="rung">
+                      <div><b>Not placed</b></div>
+                      <div>
+                        <div class="line">
+                          <i class="dot"></i>
+                          <div class="ln">Carta · Share options</div>
+                          <div class="lv"><b>£24,000</b></div>
+                        </div>
+                        <div class="line">
+                          <i class="dot"></i>
+                          <div class="ln">Crowdcube · Shares</div>
+                          <div class="lv"><b>£3,000</b></div>
+                        </div>
+                        <div class="line">
+                          <i class="dot"></i>
+                          <div class="ln">Home · Our flat</div>
+                          <div class="lv"><b>£415,000</b><span class="yours">Manual</span></div>
+                        </div>
+                        <div class="line">
+                          <i class="dot"></i>
+                          <div class="ln">Mortgage · Repayment mortgage</div>
+                          <div class="lv"><b>-£312,000</b><span class="yours">Manual</span></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="cur">
+                    <b>EUR</b
+                    ><span>Each currency is its own ladder; no currency conversion is applied in this breakdown</span>
+                  </div>
+                  <div class="lad">
+                    <div class="rung">
+                      <div><b>Today</b><small>age 38</small></div>
+                      <div>
+                        <div class="line">
+                          <i class="dot today"></i>
+                          <div class="ln">DEGIRO · Investment account</div>
+                          <div class="lv"><b>€18,600</b></div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="rung">
+                      <div><b>2028</b><small>age 40</small></div>
+                      <div>
+                        <div class="line">
+                          <i class="dot next"></i>
+                          <div class="ln">MeDirect · Fixed-term deposit</div>
+                          <div class="lv"><b>€12,000</b></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <figcaption class="cap">Press When to see the same accounts by year.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="p sheet">
+          <div class="wrap two">
+            <div class="stack">
+              <h2>Would your life partner know where to look if you're suddenly sick?</h2>
+              <p class="lead">
+                Once everything is in one list, you can save a plain-text version: each provider and account, and the
+                company that holds it. This list has no credentials and no exact figures. Print it and give it to
+                someone you trust.
+              </p>
+            </div>
+            <pre>
+What I have and where
+
+MeDirect
+    - Fixed-term deposit
+      Held by: MeDirect Bank Plc (Malta)
+      Money reachable: 2028
+
+interactive investor
+    - SIPP
+      Held by: Interactive Investor Services Limited (UK)
+      Money reachable: at pension age
+
+PensionBee
+    - Pension
+      Held by: PensionBee Ltd (UK)
+      Money reachable: at pension age
+
+This list holds no passwords and no figures.</pre>
+          </div>
+        </section>
+      </div>
+
+      <div class="who" data-who="jo" hidden>
+        <div class="night hero">
+          <div class="wrap">
+            <div class="top">
+              <h1>Net worth is the wrong number.</h1>
+              <div>
+                <p class="lead">
+                  It adds up your home, your pensions and your savings as if you could spend them all tomorrow. Clarela
+                  is a free Mac app that shows what you can use today, and the year the rest opens up.
+                </p>
+                <div class="cta">
+                  <a class="btn a" href="#see-jo">Explore the app</a
+                  ><a class="btn b" href="install.html">How to install</a>
+                </div>
+                <p class="trust">Runs only on your device. Can’t touch your money. Free!</p>
+              </div>
+            </div>
+            <div class="meter" role="group" aria-label="What David owns, and what David can use at each age">
+              <p class="bio" style="margin: 0 0 22px">
+                <svg class="av2" viewBox="0 0 64 64" width="60" height="60" aria-hidden="true">
+                  <clipPath id="c-jo-60"><circle cx="32" cy="32" r="32" /></clipPath>
+                  <g clip-path="url(#c-jo-60)">
+                    <rect width="64" height="64" fill="#D9DFC9" />
+                    <path d="M7 66c0-14 11-20 25-20s25 6 25 20z" fill="#5F7046" />
+                    <rect x="27" y="37" width="10" height="11" rx="4" fill="#D9AC88" />
+                    <circle cx="20.5" cy="29.5" r="2.4" fill="#EBC2A0" />
+                    <circle cx="43.5" cy="29.5" r="2.4" fill="#EBC2A0" />
+                    <ellipse cx="32" cy="28" rx="11.5" ry="13.2" fill="#EBC2A0" />
+                    <path
+                      d="M20.5 26c-.500-9 4.5-14.5 11.5-14.5S44 17 43.5 26c-2-4-5-6.5-11.5-6.5S22.5 22 20.5 26z"
+                      fill="#8E8A84"
+                    />
+                    <path
+                      d="M22.5 35c1 6 5 9 9.5 9s8.5-3 9.5-9c-3 3-6 4-9.5 4s-6.5-1-9.5-4z"
+                      fill="#8E8A84"
+                      opacity=".35"
+                    />
+                    <g fill="none" stroke="#2B2825" stroke-width="1.4">
+                      <rect x="22.8" y="25.8" width="8" height="6.4" rx="2.6" />
+                      <rect x="33.2" y="25.8" width="8" height="6.4" rx="2.6" />
+                      <path d="M30.8 28.6h2.4" />
+                    </g>
+                    <path d="M27 46l5 5 5-5" fill="none" stroke="#F8F7F4" stroke-width="2" stroke-linejoin="round" />
+                    <circle cx="27" cy="29" r="1.4" fill="#2B2018" />
+                    <circle cx="37" cy="29" r="1.4" fill="#2B2018" />
+                    <path
+                      d="M27.5 35q4.5 3.6 9 0"
+                      fill="none"
+                      stroke="#2B2018"
+                      stroke-width="1.5"
+                      stroke-linecap="round"
+                    />
+                  </g></svg
+                ><span
+                  ><b>David, 47, Leeds.</b><br />A house, two pensions, and a growing interest in the number 60.</span
+                >
+              </p>
+              <div class="read">
+                <div class="use">
+                  <small id="useLabel">Today, at 47, David can use</small><strong id="use">£60,600</strong
+                  ><em id="sp">+ £12,548 a year from the State Pension</em>
+                </div>
+                <div class="own"><small>David’s net worth</small><strong>£613,100</strong></div>
+              </div>
+              <div class="band" aria-hidden="true">
+                <div class="seg on" style="flex: 60600"></div>
+                <div class="seg" style="flex: 15000"></div>
+                <div class="seg" style="flex: 10000"></div>
+                <div class="seg" style="flex: 167500"></div>
+                <div class="seg none" style="flex: 18000"></div>
+                <div class="seg none" style="flex: 342000"></div>
+              </div>
+              <div class="keys">
+                <span>ISAs and cash <b>£60,600</b></span
+                ><span>Deposit, ends 2029 <b>£15,000</b></span
+                ><span>Deposit, ends 2034 <b>£10,000</b></span
+                ><span>Two pensions <b>£167,500</b></span
+                ><span>Company shares <b>£18,000</b></span
+                ><span>Home, after the mortgage <b>£342,000</b></span>
+              </div>
+              <div class="yrs" id="yrs" aria-hidden="true"></div>
+              <div class="yl" id="yl" aria-hidden="true"></div>
+              <div class="stops" id="stops" style="margin-top: 22px"></div>
+              <div class="age" style="margin-top: 14px">
+                <label for="age">Or drag to move through the years</label
+                ><input id="age" type="range" min="47" max="68" step="1" value="47" />
+              </div>
+              <p class="say" id="say" aria-live="polite"></p>
+            </div>
+          </div>
+        </div>
+
+        <section id="see-jo" class="p sheet">
+          <div class="wrap two appgrid">
+            <div class="stack">
+              <h2>Stop work at 60. State Pension is at 68. What pays for the eight years between?</h2>
+              <p class="lead">
+                Clarela places each account on the timeline for the year you can use it. Tell it when you’d like to stop
+                work, and it shows the years with no income.
+              </p>
+              <p class="lead">
+                The dates come from your providers, from what you type, and from pension age rules. There are no
+                forecasts and no guesses: every figure is what you have today.
+              </p>
+              <p class="lead">
+                Want to think a plan through? The Ask tab answers with your own AI, which stays off until you turn it
+                on.
+              </p>
+            </div>
+            <figure>
+              <div
+                class="win"
+                role="img"
+                aria-label="Clarela’s When screen with David’s accounts on a GBP timeline, from today to 2047"
+              >
+                <div class="bar"><i></i><i></i><i></i></div>
+                <div class="tabs">
+                  <div><span>Holdings</span><span class="on">When</span><span>Ask</span></div>
+                </div>
+                <div class="scr">
+                  <p>
+                    <b style="color: var(--ink)">This is not a forecast.</b> Values reported today are placed by when
+                    they become reachable.
+                  </p>
+                  <div class="cur">
+                    <b>GBP</b><span>Born 1979 · planned retirement at 60 (change this in the app's Settings)</span>
+                  </div>
+                  <div class="lad">
+                    <div class="rung">
+                      <div><b>Today</b><small>age 47</small></div>
+                      <div>
+                        <div class="line">
+                          <i class="dot today"></i>
+                          <div class="ln">Trading 212 · Stocks ISA</div>
+                          <div class="lv"><b>£38,400</b></div>
+                        </div>
+                        <div class="line">
+                          <i class="dot today"></i>
+                          <div class="ln">Moneybox · Cash ISA</div>
+                          <div class="lv"><b>£14,200</b></div>
+                        </div>
+                        <div class="line">
+                          <i class="dot today"></i>
+                          <div class="ln">Cash at a bank · Current account</div>
+                          <div class="lv"><b>£8,000</b><span class="yours">Manual</span></div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="rung">
+                      <div><b>2029</b><small>age 50</small></div>
+                      <div>
+                        <div class="line">
+                          <i class="dot next"></i>
+                          <div class="ln">MeDirect · Fixed-term deposit</div>
+                          <div class="lv"><b>£15,000</b></div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="rung">
+                      <div><b>2034</b><small>age 55</small></div>
+                      <div>
+                        <div class="line">
+                          <i class="dot next"></i>
+                          <div class="ln">MeDirect · Fixed-term deposit</div>
+                          <div class="lv"><b>£10,000</b></div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="rung">
+                      <div><b>2036</b><small>age 57</small></div>
+                      <div>
+                        <div class="line">
+                          <i class="dot next"></i>
+                          <div class="ln">PensionBee · Pension</div>
+                          <div class="lv"><b>£96,000</b></div>
+                        </div>
+                        <div class="line">
+                          <i class="dot next"></i>
+                          <div class="ln">interactive investor · SIPP</div>
+                          <div class="lv"><b>£71,500</b></div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="rung">
+                      <div><b>2039</b><small>age 60 · you plan to stop work</small></div>
+                      <div>
+                        <p>
+                          <b>2039 to 2047: 8 years with no income you typed</b>, from the age you plan to stop work
+                          until the pension you typed starts.
+                        </p>
+                        <p style="color: var(--ink-2); margin-top: 4px">
+                          Reachable by 2039: <b>£253,100</b> across 6 accounts and 1 entry.
+                        </p>
+                      </div>
+                    </div>
+                    <div class="rung">
+                      <div><b>2047</b><small>age 68</small></div>
+                      <div>
+                        <div class="line">
+                          <i class="dot later"></i>
+                          <div class="ln">
+                            UK State Pension<small
+                              >Treat it as income that may change, not as a pot you own. This is never summed with the
+                              rows above.</small
+                            >
+                          </div>
+                          <div class="lv"><b>£12,548 a year</b><span class="yours">Manual</span></div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="rung">
+                      <div><b>Not placed</b></div>
+                      <div>
+                        <div class="line">
+                          <i class="dot"></i>
+                          <div class="ln">Carta · Share options</div>
+                          <div class="lv"><b>£18,000</b></div>
+                        </div>
+                        <div class="line">
+                          <i class="dot"></i>
+                          <div class="ln">Home · House</div>
+                          <div class="lv"><b>£540,000</b><span class="yours">Manual</span></div>
+                        </div>
+                        <div class="line">
+                          <i class="dot"></i>
+                          <div class="ln">Mortgage · Repayment mortgage</div>
+                          <div class="lv"><b>-£198,000</b><span class="yours">Manual</span></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </figure>
+          </div>
+        </section>
+      </div>
+
+      <section class="p">
+        <div class="wrap">
+          <h2>Several questions. Exact answers.</h2>
+          <p class="lead" style="margin-top: 20px">
+            Each person starts with the question that matters most to them.<br />
+            All the answers are in the same free app.
+          </p>
+          <div class="three" id="three">
+            <div data-who="alex">
+              <svg class="av2" viewBox="0 0 64 64" width="56" height="56" aria-hidden="true">
+                <clipPath id="c-alex-56"><circle cx="32" cy="32" r="32" /></clipPath>
+                <g clip-path="url(#c-alex-56)">
+                  <rect width="64" height="64" fill="#BFDCE4" />
+                  <path d="M7 66c0-14 11-20 25-20s25 6 25 20z" fill="#2E8FA8" />
+                  <rect x="27" y="37" width="10" height="11" rx="4" fill="#E0B48C" />
+                  <circle cx="20.5" cy="29.5" r="2.4" fill="#F0C9A4" />
+                  <circle cx="43.5" cy="29.5" r="2.4" fill="#F0C9A4" />
+                  <ellipse cx="32" cy="28" rx="11.5" ry="13.2" fill="#F0C9A4" />
+                  <path
+                    d="M19.5 28c-2-11 4-18 13-18 9 0 14 6 12 17-2-4-4-6-7-7-4 2-10 3-14 2-2 1-3 3-4 6z"
+                    fill="#6B4A2E"
+                  />
+                  <path
+                    d="M22 47c3 5 17 5 20 0"
+                    fill="none"
+                    stroke="#1F6E84"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                  />
+                  <circle cx="27" cy="29" r="1.4" fill="#2B2018" />
+                  <circle cx="37" cy="29" r="1.4" fill="#2B2018" />
+                  <path
+                    d="M27.5 35q4.5 3.6 9 0"
+                    fill="none"
+                    stroke="#2B2018"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                </g></svg
+              ><small>Lukas, late 20s</small>
+              <h3>What do I really own?</h3>
+              <p>One list across every app, a weekly briefing, and your own AI to look inside your holdings.</p>
+              <button type="button">See Lukas’s story</button>
+            </div>
+            <div data-who="sam">
+              <svg class="av2" viewBox="0 0 64 64" width="56" height="56" aria-hidden="true">
+                <clipPath id="c-sam-56"><circle cx="32" cy="32" r="32" /></clipPath>
+                <g clip-path="url(#c-sam-56)">
+                  <rect width="64" height="64" fill="#E3D3EA" />
+                  <path d="M17 46V28C17 17 23.5 10 32 10s15 7 15 18v18c0 3-7 3-7 0H24c0 3-7 3-7 0z" fill="#2B2018" />
+                  <path d="M7 66c0-14 11-20 25-20s25 6 25 20z" fill="#7A498E" />
+                  <rect x="27" y="37" width="10" height="11" rx="4" fill="#B57B50" />
+                  <circle cx="20.5" cy="29.5" r="2.4" fill="#C98F62" />
+                  <circle cx="43.5" cy="29.5" r="2.4" fill="#C98F62" />
+                  <ellipse cx="32" cy="28" rx="11.5" ry="13.2" fill="#C98F62" />
+                  <path
+                    d="M20 28c0-10 5-15.5 12-15.5S44 18 44 28c-4-1-8-4-10.5-8.5C31 24 26 27 20 28z"
+                    fill="#2B2018"
+                  />
+                  <circle cx="20.3" cy="34" r="1.3" fill="#F8F7F4" />
+                  <circle cx="43.7" cy="34" r="1.3" fill="#F8F7F4" />
+                  <circle cx="27" cy="29" r="1.4" fill="#2B2018" />
+                  <circle cx="37" cy="29" r="1.4" fill="#2B2018" />
+                  <path
+                    d="M27.5 35q4.5 3.6 9 0"
+                    fill="none"
+                    stroke="#2B2018"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                </g></svg
+              ><small>Emma, late 30s</small>
+              <h3>Where is everything?</h3>
+              <p>
+                Every account, your home and your mortgage in one private list, plus an Emergency Summary (with no
+                figures) to hand to someone you trust.
+              </p>
+              <button type="button">See Emma’s story</button>
+            </div>
+            <div data-who="jo">
+              <svg class="av2" viewBox="0 0 64 64" width="56" height="56" aria-hidden="true">
+                <clipPath id="c-jo-56"><circle cx="32" cy="32" r="32" /></clipPath>
+                <g clip-path="url(#c-jo-56)">
+                  <rect width="64" height="64" fill="#D9DFC9" />
+                  <path d="M7 66c0-14 11-20 25-20s25 6 25 20z" fill="#5F7046" />
+                  <rect x="27" y="37" width="10" height="11" rx="4" fill="#D9AC88" />
+                  <circle cx="20.5" cy="29.5" r="2.4" fill="#EBC2A0" />
+                  <circle cx="43.5" cy="29.5" r="2.4" fill="#EBC2A0" />
+                  <ellipse cx="32" cy="28" rx="11.5" ry="13.2" fill="#EBC2A0" />
+                  <path
+                    d="M20.5 26c-.500-9 4.5-14.5 11.5-14.5S44 17 43.5 26c-2-4-5-6.5-11.5-6.5S22.5 22 20.5 26z"
+                    fill="#8E8A84"
+                  />
+                  <path
+                    d="M22.5 35c1 6 5 9 9.5 9s8.5-3 9.5-9c-3 3-6 4-9.5 4s-6.5-1-9.5-4z"
+                    fill="#8E8A84"
+                    opacity=".35"
+                  />
+                  <g fill="none" stroke="#2B2825" stroke-width="1.4">
+                    <rect x="22.8" y="25.8" width="8" height="6.4" rx="2.6" />
+                    <rect x="33.2" y="25.8" width="8" height="6.4" rx="2.6" />
+                    <path d="M30.8 28.6h2.4" />
+                  </g>
+                  <path d="M27 46l5 5 5-5" fill="none" stroke="#F8F7F4" stroke-width="2" stroke-linejoin="round" />
+                  <circle cx="27" cy="29" r="1.4" fill="#2B2018" />
+                  <circle cx="37" cy="29" r="1.4" fill="#2B2018" />
+                  <path
+                    d="M27.5 35q4.5 3.6 9 0"
+                    fill="none"
+                    stroke="#2B2018"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                </g></svg
+              ><small>David, late 40s</small>
+              <h3>When can I use my money?</h3>
+              <p>What you can use today, and then each year when the rest of your accounts open up.</p>
+              <button type="button">See David’s story</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="p" id="more">
+        <div class="wrap">
+          <h2>And there’s more inside.</h2>
+          <p class="lead" style="margin-top: 20px">
+            Whichever question you start with, the same app gives you all of this.
+          </p>
+          <div class="more">
+            <div>
+              <h3>See how each account has moved.</h3>
+              <p>
+                Clarela remembers every reading. A small line beside each figure shows its value over time. Press the
+                line to open the full history, kept on your device.
+              </p>
+            </div>
+            <div>
+              <h3>Everything you own, not only shares.</h3>
+              <p>
+                Pensions, savings, money you’ve lent, crowdfunding shares and share options sit in the same list as your
+                funds. Add your home, your mortgage or a loan yourself, and set your own price for shares that have
+                none.
+              </p>
+            </div>
+            <div>
+              <h3>Lived in more than one country?</h3>
+              <p>
+                Clarela reads providers in more than 20 European countries. Each currency stays as it is, and you get
+                one total in the currency you choose.
+              </p>
+            </div>
+            <div>
+              <h3>Free, and open for anyone to check.</h3>
+              <p>
+                Clarela is free, with no adverts. Its code is public, so you, or someone you trust, can read what it
+                does.
+              </p>
+              <p><a href="https://github.com/Clarela/app-macos" rel="noopener">Open the code on GitHub</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="p sheet" id="providers">
+        <div class="wrap">
+          <h2>Check that your providers are covered.</h2>
+          <p class="lead" style="margin-top: 20px">
+            Europe has no common way to bring your investments, pensions and savings into one single view. Clarela
+            connects to each provider one by one, reads your holdings, synthesises them and organises them for easier
+            reading. More than 30 providers are supported so far, with more on the way.
+          </p>
+          <fieldset class="chips" id="chips"><legend>Tick every country where you have accounts</legend></fieldset>
+          <p class="tally" id="tally" aria-live="polite"></p>
+          <div class="groups" id="groups" style="margin-top: 20px"></div>
+          <div class="ask">
+            <div>
+              <h3>Is your provider marked with “on request”?</h3>
+              <p>
+                Some providers are experimental and not included by default when you install Clarela. You will need to
+                request access for them.
+              </p>
+            </div>
+            <a class="btn dark" href="on-request.html">How to ask for a provider</a>
+          </div>
+          <p class="lead" style="margin-top: 32px">
+            Provider not listed? You can always add assets manually, in GBP, EUR, USD, PLN, DKK or CHF.
+          </p>
+        </div>
+      </section>
+
+      <section class="p" id="private">
+        <div class="wrap">
+          <h2>We can’t see your accounts. Nothing is sent to us ever.</h2>
+          <p class="lead" style="margin-top: 20px">
+            There is no Clarela account and no Clarela server. The app connects straight from your device. It can read
+            your balances but can't trade, transfer, or withdraw. It only ever talks to:
+          </p>
+          <div class="go">
+            <div>
+              <h3>Your providers</h3>
+              <p>
+                Your device is the one that reads your balances and holdings — exactly like when you use your browser.
+                Check your provider’s terms before you connect.
+              </p>
+            </div>
+            <div>
+              <h3>The European Central Bank</h3>
+              <p>Today’s exchange rates, to show a total in the currency you pick.</p>
+            </div>
+            <div>
+              <h3>GitHub</h3>
+              <p>Asks if there is a newer version when Clarela opens. You can always turn this check off.</p>
+            </div>
+            <div>
+              <h3>An AI service, only if you connect one</h3>
+              <p>
+                When you press Send, it gets your question and details such as provider, account and holding names,
+                percentages, years to your planned retirement, and your own entries by type and currency. Amounts go
+                only if you tick the box. Credentials, account numbers, birth year and value history stay on your
+                device.
+              </p>
+            </div>
+          </div>
+          <div class="cta"><a class="btn dark" href="how-it-works.html">Read how Clarela works</a></div>
+        </div>
+      </section>
+
+      <section class="night end" id="get">
+        <div class="wrap">
+          <h2>Free, and made for Mac.</h2>
+          <p class="lead">
+            Install Clarela on your Mac in three steps, and see everything you own in one private list.
+          </p>
+          <div class="cta">
+            <a class="btn a" href="install.html">How to install</a
+            ><a class="btn b" href="https://github.com/Clarela/app-macos" rel="noopener">Open the code on GitHub</a>
+          </div>
+          <p class="after">
+            A signed download is coming, and an iPad app is being built.
+            <a href="#providers">See which providers are covered</a>, or
+            <a href="on-request.html">how to ask for one that is on request</a>.
+          </p>
+        </div>
+      </section>
+    </main>
+    <!-- shared:footer -->
+    <footer class="night">
+      <div class="wrap">
+        <span class="logo" style="font-size: 18px"
+          ><svg viewBox="0 0 100 100" width="20" height="20" aria-hidden="true">
+            <defs>
+              <linearGradient id="m2a" x1=".1" y1="0" x2=".85" y2="1">
+                <stop offset="0" stop-color="#FBD98F" />
+                <stop offset=".45" stop-color="#F0A83A" />
+                <stop offset="1" stop-color="#C6741E" />
+              </linearGradient>
+              <linearGradient id="m2b" x1="0" y1="0" x2=".8" y2="1">
+                <stop offset="0" stop-color="#F5C55F" />
+                <stop offset="1" stop-color="#C6741E" />
+              </linearGradient>
+            </defs>
+            <path d="M20,-2 L44,-2 L92,102 L56,102 Z" fill="url(#m2a)" />
+            <path d="M-4,-2 L8,-2 L42,102 L26,102 Z" fill="url(#m2b)" opacity=".5" />
+            <path d="M58,-2 L64,-2 L106,102 L94,102 Z" fill="url(#m2b)" opacity=".3" /></svg
+          >clarela</span
+        >
+        <nav aria-label="Footer">
+          <a href="how-it-works.html">How it works</a><a href="./#providers">Providers</a
+          ><a href="on-request.html">Providers on request</a><a href="./#private">Privacy</a
+          ><a href="install.html">Install</a
+          ><a href="https://github.com/Clarela/app-macos" rel="noopener">Code on GitHub</a>
+        </nav>
+        <p>Independent. Not affiliated with any provider. Not financial advice.</p>
+      </div>
+    </footer>
+    <!-- /shared:footer -->
+    <script src="assets/providers.js"></script>
+    <script src="assets/site.js"></script>
+  </body>
+</html>

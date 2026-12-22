@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- shared:head -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Clarela" />
+    <meta property="og:image" content="https://clarela.app/assets/social.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0F0E0D" />
+    <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="assets/fonts/schibsted-grotesk-latin-wght-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="assets/site.css" />
+    <!-- /shared:head -->
+
+    <title>Providers on request · Clarela</title>
+    <meta
+      name="description"
+      content="How to ask for the Clarela providers that are shared on request: a GitHub account, one email to us, and a token you keep on your device."
+    />
+
+    <meta property="og:title" content="Providers on request · Clarela" />
+    <meta
+      property="og:description"
+      content="How to ask for the Clarela providers that are shared on request: a GitHub account, one email to us, and a token you keep on your device."
+    />
+    <meta property="og:url" content="https://clarela.app/on-request.html" />
+  </head>
+  <body>
+    <!-- shared:header -->
+    <div class="night topbar">
+      <header>
+        <div class="wrap">
+          <a class="logo" href="./#top"
+            ><svg viewBox="0 0 100 100" width="30" height="30" aria-hidden="true">
+              <defs>
+                <linearGradient id="s1a" x1=".1" y1="0" x2=".85" y2="1">
+                  <stop offset="0" stop-color="#FBD98F" />
+                  <stop offset=".45" stop-color="#F0A83A" />
+                  <stop offset="1" stop-color="#C6741E" />
+                </linearGradient>
+                <linearGradient id="s1b" x1="0" y1="0" x2=".8" y2="1">
+                  <stop offset="0" stop-color="#F5C55F" />
+                  <stop offset="1" stop-color="#C6741E" />
+                </linearGradient>
+              </defs>
+              <path d="M20,-2 L44,-2 L92,102 L56,102 Z" fill="url(#s1a)" />
+              <path d="M-4,-2 L8,-2 L42,102 L26,102 Z" fill="url(#s1b)" opacity=".5" />
+              <path d="M58,-2 L64,-2 L106,102 L94,102 Z" fill="url(#s1b)" opacity=".3" /></svg
+            >clarela</a
+          >
+          <nav aria-label="Main">
+            <a href="how-it-works.html">How it works</a><a href="./#providers">Providers</a
+            ><a href="on-request.html" aria-current="page">On request</a><a href="./#private">Privacy</a
+            ><a href="install.html">Install</a>
+          </nav>
+        </div>
+      </header>
+    </div>
+    <!-- /shared:header -->
+    <main class="page">
+      <div class="night pagehead">
+        <div class="wrap">
+          <h1>Providers on request.</h1>
+          <p class="lead">
+            Some providers aren't included in the standard Clarela app on first install. We share access to those one
+            person at a time. The <a href="./#providers">provider list</a> marks them “on request”. This page explains
+            how to request access to such providers.
+          </p>
+        </div>
+      </div>
+      <section class="p">
+        <div class="wrap prose">
+          <h2>What it takes</h2>
+          <ul>
+            <li>
+              <b>A GitHub account.</b> GitHub is the platform where open-source applications like Clarela publish their
+              source code. Having a GitHub account is completely free. A GitHub account is never managed by Clarela.
+            </li>
+            <li>
+              <b>One email to us</b>, with your GitHub account’s username and the “on request” providers you’d like to
+              use.
+            </li>
+            <li>
+              <b>A token.</b> A token is a long unique code that works like a password for one job. Here the job is
+              letting Clarela download those “on request” providers. The token stays saved on your device as part of
+              Clarela settings.
+            </li>
+          </ul>
+          <p class="note">
+            This email is the one time you send anything to Clarela's developers. It gives us only your GitHub username
+            and the “on request” provider names you use. Clarela itself still sends us nothing.
+          </p>
+
+          <ol class="steps light">
+            <li>
+              <h3>Make a GitHub account for Clarela</h3>
+              <p>
+                The GitHub account will be allowed to read the providers you ask for. As the account token you use in
+                your Clarela settings later may be able to reach anything else of yours on GitHub, we suggest creating a
+                separate GitHub account that you use only for Clarela.
+              </p>
+              <p>
+                GitHub’s terms allow one free personal account, plus one more free account for automated jobs like this
+                one, which it calls a machine account. You can also use the account you already have.
+              </p>
+              <p><a href="https://github.com/signup" rel="noopener">Create an account on GitHub</a></p>
+            </li>
+            <li>
+              <h3>Email us the username</h3>
+              <p>Tell us the GitHub username and which providers you’d like. That is all we need.</p>
+              <p>
+                <a
+                  class="btn dark"
+                  href="mailto:clarela.dev@gmail.com?subject=Providers%20on%20request&amp;body=My%20GitHub%20username%3A%0A%0AThe%20providers%20I%20would%20like%3A%0A"
+                  >Email us</a
+                >
+              </p>
+              <p><b>Never send a password or a token</b>, to us or to anyone. We <b>never</b> need them.</p>
+            </li>
+            <li>
+              <h3>Accept the invitation</h3>
+              <p>
+                We give that account permission to read the providers you asked for. It can read them and can’t change
+                them. GitHub emails you an invitation; open it and accept. A person answers these requests, so allow us
+                a little time to react, especially during weekends.
+              </p>
+            </li>
+            <li>
+              <h3>Make a token</h3>
+              <p>Signed in to GitHub with that account:</p>
+              <ol>
+                <li>Click your picture, top right, then <b>Settings</b>.</li>
+                <li>At the bottom of the left-hand list, choose <b>Developer settings</b>.</li>
+                <li>Choose <b>Personal access tokens</b>, then <b>Tokens (classic)</b>.</li>
+                <li>Choose <b>Generate new token</b>, then <b>Generate new token (classic)</b>.</li>
+                <li>In <b>Note</b> type “Clarela”. Pick an <b>Expiration</b>.</li>
+                <li>Tick <b>repo</b> and nothing else.</li>
+                <li>
+                  Press <b>Generate token</b> and copy the code. It starts with <code>ghp_</code>, and GitHub shows it
+                  only once.
+                </li>
+              </ol>
+              <p>
+                A token can do what its account can do. This account can only read the providers we shared, so that is
+                all the token can do.
+              </p>
+              <p><a href="https://github.com/settings/tokens" rel="noopener">Open the tokens page on GitHub</a></p>
+            </li>
+            <li>
+              <h3>Save the token in Clarela</h3>
+              <ol>
+                <li>
+                  In Clarela, choose <b>Unlock all</b>. The token is locked away with your saved connections, so Clarela
+                  has to be unlocked first.
+                </li>
+                <li>Open <b>Settings</b>, then <b>Preferences</b>.</li>
+                <li>Find <b>GitHub access for private providers</b>, paste the token and press <b>Save</b>.</li>
+              </ol>
+              <p>
+                Clarela then says “A token is saved.” It is kept sealed in your Mac’s Keychain and is sent only to
+                GitHub, only to download these providers. Clarela can’t keep a token if you have set it to save nothing
+                on this device.
+              </p>
+            </li>
+            <li>
+              <h3>Install the provider</h3>
+              <p>
+                Still in <b>Preferences</b>, look at <b>Providers</b>. The ones on request are marked “Private”. Press
+                <b>Install</b> next to yours. Clarela restarts, and the provider is there when you add an account.
+              </p>
+            </li>
+          </ol>
+
+          <h2>Later on</h2>
+          <ul>
+            <li>
+              <b>When the token runs out</b>, make a new one the same way and press <b>Replace</b> in the same place in
+              Settings.
+            </li>
+            <li><b>To stop</b>, press <b>Forget</b> in Clarela, then delete the token on GitHub’s tokens page.</li>
+            <li><b>Lost the token?</b> You can’t see it again. Make a new one and replace it.</li>
+          </ul>
+          <h2>Where next</h2>
+          <div class="cta onward">
+            <a class="btn dark" href="how-it-works.html">How Clarela works</a
+            ><a class="btn ghost" href="./#providers">Check your providers</a
+            ><a class="btn ghost" href="install.html">How to install</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- shared:footer -->
+    <footer class="night">
+      <div class="wrap">
+        <span class="logo" style="font-size: 18px"
+          ><svg viewBox="0 0 100 100" width="20" height="20" aria-hidden="true">
+            <defs>
+              <linearGradient id="m2a" x1=".1" y1="0" x2=".85" y2="1">
+                <stop offset="0" stop-color="#FBD98F" />
+                <stop offset=".45" stop-color="#F0A83A" />
+                <stop offset="1" stop-color="#C6741E" />
+              </linearGradient>
+              <linearGradient id="m2b" x1="0" y1="0" x2=".8" y2="1">
+                <stop offset="0" stop-color="#F5C55F" />
+                <stop offset="1" stop-color="#C6741E" />
+              </linearGradient>
+            </defs>
+            <path d="M20,-2 L44,-2 L92,102 L56,102 Z" fill="url(#m2a)" />
+            <path d="M-4,-2 L8,-2 L42,102 L26,102 Z" fill="url(#m2b)" opacity=".5" />
+            <path d="M58,-2 L64,-2 L106,102 L94,102 Z" fill="url(#m2b)" opacity=".3" /></svg
+          >clarela</span
+        >
+        <nav aria-label="Footer">
+          <a href="how-it-works.html">How it works</a><a href="./#providers">Providers</a
+          ><a href="on-request.html" aria-current="page">Providers on request</a><a href="./#private">Privacy</a
+          ><a href="install.html">Install</a
+          ><a href="https://github.com/Clarela/app-macos" rel="noopener">Code on GitHub</a>
+        </nav>
+        <p>Independent. Not affiliated with any provider. Not financial advice.</p>
+      </div>
+    </footer>
+    <!-- /shared:footer -->
+  </body>
+</html>
